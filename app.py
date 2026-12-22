@@ -93,7 +93,6 @@ def extract_from_pdf(file_obj, filename: str):
                     "Tag No.": full_tag,
                     "Tag Code": tag_code,
                     "Description": desc,
-                    "Length Check (<=40)": "OK" if len(desc) <= 40 else "Exceeds 40 chars",
                 }
             )
 
@@ -112,7 +111,6 @@ def build_excel_bytes(doc_row: dict, tags: list[dict]) -> bytes:
                 "Tag No.",
                 "Tag Code",
                 "Description",
-                "Length Check (<=40)",
             ]
         )
     )
